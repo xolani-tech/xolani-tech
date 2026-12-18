@@ -1,10 +1,28 @@
 ## Xolani Sodam
 
-###  'FullStack Web Developer'
-I'm a passionate junior Full-stack developer with practical experince in building responsive web applications, Restful APIs and database-driven systems. Passionate about creating secure, user-focused digital solutins that solve real-world problems.
+<br>
 
+<div align="center">
 
-## 🚀 Skills & Technologies
+<img src="https://via.placeholder.com/600x300?text=Your+Photo+Here" width="480" alt="profile photo" />
+
+<br>
+
+*I turned [side quests / curiosity / late nights] into a profession/craft.*<br>
+*All it took was being serious about the things that actually compound, ignoring the noise, and will be shipping until the work speaks louder than the bio.*<br>
+*If I had to give one piece of advice on carving your own path: protect your attention. The world will try to rent it from you forever. Don’t let it.*
+
+<br>
+
+</div>
+
+**[xolanisodam.com](https://xolanisodam.com) →**
+
+---
+
+## Now
+
+building
 
 ### 🌐 Frontend
 
@@ -29,10 +47,13 @@ I'm a passionate junior Full-stack developer with practical experince in buildin
 
 
 
-## 📫 Connect with Me
-- Email: jonathanmicah23@gmail.com 
-- LinkedIn: [My LinkedIn](https://www.linkedin.com/in/xolani-sodam-0376782a7?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B78Yyfk7pSLuaG0DPkfUhBw%3D%3D) 
-- Portfolio: [My portfolio](https://xolanisodam.vercel.app)
+## Elsewhere
 
-Thanks for stopping by!
+[X](https://x.com/stdout) ·
+[LinkedIn](https://linkedin.com/in/xolanisodam) ·
+[Personal Site](https://xolanisodam.com)
+
+---
+
+*thanks for reading · go build something*
 
