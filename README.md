@@ -1,7 +1,7 @@
-## Hey team 👋 I'm Xolani Sodam
+## Xolani Sodam
 
 ###  'FullStack Web Developer'
-Welcome to my GitHub profile! I'm a passionate junior Full-stack developer with practical experince in building responsive web applications, Restful APIs and database-driven systems. Passionate about creating secure, user-focused digital solutins that solve real-world problems.
+I'm a passionate junior Full-stack developer with practical experince in building responsive web applications, Restful APIs and database-driven systems. Passionate about creating secure, user-focused digital solutins that solve real-world problems.
 
 
 ## 🚀 Skills & Technologies
