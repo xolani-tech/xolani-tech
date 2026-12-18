@@ -4,14 +4,14 @@
 
 <div align="center">
 
-<img src="https://via.placeholder.com/600x300?text=Your+Photo+Here" width="480" alt="profile photo" />
+<img src="https://media.timeout.com/images/106006274/1920/1440/image.webp" width="480" alt="profile photo" />
 
 <br>
 
 *I turned [side quests / curiosity / late nights] into a profession/craft.*<br>
 *All it took was being serious about the things that actually compound, ignoring the noise, and will be shipping until the work speaks louder than the bio.*<br>
 *If I had to give one piece of advice on carving your own path: protect your attention. The world will try to rent it from you forever. Don’t let it.*
-
+*reach for the STARS*
 <br>
 
 </div>
