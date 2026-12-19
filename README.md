@@ -46,6 +46,13 @@ building
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?logo=mongodb&logoColor=white)
 
 
+## GitHub Stats
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=xolani-tech&theme=dark)](https://git.io/streak-stats)
+
+
+
+**Consulting / Collabs** : short note if relevant · [DM me](https://x.com/stdout)
 
 ## Elsewhere
 
