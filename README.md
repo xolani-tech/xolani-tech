@@ -15,7 +15,8 @@
 <br>
 
 </div>
-![Uploading claude-footer.gif…]()
+
+<img width="960" height="66" alt="claude-footer" src="https://github.com/user-attachments/assets/1ba8eb67-0388-4934-bf26-b7d51ede2dc5" />
 
 **[xolanisodam.com](https://xolanisodam.com) →**
 
