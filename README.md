@@ -15,6 +15,7 @@
 <br>
 
 </div>
+![Uploading claude-footer.gif…]()
 
 **[xolanisodam.com](https://xolanisodam.com) →**
 
